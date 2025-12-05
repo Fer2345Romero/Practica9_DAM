@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD de Productos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="theme-toggle"> 🌙 Modo Oscuro</button>
+    <h1>Gestión de Productos</h1>
+
+    <form id="productForm">
+        <input type="hidden" id="productId">
+        <input type="text" id="productName" placeholder="Nombre del producto" required>
+        <input type="number" id="productQuantity" placeholder="Cantidad" required>
+        <button type="submit">Guardar</button>
+        <button type="button" id="cancelButton" style="display:none;">Cancelar</button>
+    </form>
+
+    <hr>
+
+    <h2>Inventario</h2>
+    <ul id="productList"></ul>
+
+    <script src="./renderer.js"></script>
+</body>
+</html>
